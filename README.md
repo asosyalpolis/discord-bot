@@ -81,3 +81,4 @@ Botun sunucuya doğru şekilde katılması için aşağıdaki adımları takip e
 - Moderasyon komutları sadece sunucuda yetkili role sahip kullanıcılar tarafından kullanılabilir.
 - Botun çalışması için `Ban Members`, `Kick Members`, `Moderate Members` ve gerekli rol izinleri verilmelidir.
 - Slash komutları sunuculara kaydolması birkaç dakika sürebilir.
+"# discord-bot"  
